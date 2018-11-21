@@ -2,6 +2,8 @@
 + Set up IR sequence that turns the bedroom ac unit to fan only
     - Add UI and automations
 + Automation that sends telegram message is disk status not normal
++ Condition card on climate tab that shows a highlighted alter when there are NWS alerts
++ Improve NWS alert cooldown so I don't miss worsening conditions.
 + Hide the media controls when Switch is active or when the system is off.
 + TorqueODB2
 + Floorplan
