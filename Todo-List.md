@@ -1,5 +1,31 @@
 # Home Assistant
++ Set up IR sequence that turns the bedroom ac unit to fan only
+    - Add UI and automations
++ Automation that sends telegram message is disk status not normal
++ Hide the media controls when Switch is active or when the system is off.
++ TorqueODB2
++ Floorplan
++ tract rss feed display with media center
++ Dark Sky Weather Summaries on climate tab
++ Display Unoccupied Mode on Settings Page
 
 # Hardware
++ Upgrade to RPi 3B+
++ Use my hacked sonoff for something
 
 # Bad Janet
++ Intents:
+    - Weather In
+    - Drive Time To
+
+# Seasonal Themes
++ Jan: Clean White
++ Feb: Cold
++ Mar: Warming into greens
++ Apr: Warm blues for showers
++ May: Bright an floral
++ Jun: Lush organic
++ Jul -- Sept: Yellows and browns
++ Oct: Orange and Black
++ Nov: Orange and Brown
++ Dec: Red and Green
