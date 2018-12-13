@@ -1,4 +1,8 @@
 # Home Assistant
++ Upgrade to 0.84
+    - Make sure button entity bug for chrome on touch screens is fixed
+    - Standardize lovelace per the changelog
++ Add USGS sensor
 + Set up IR sequence that turns the bedroom ac unit to fan only
     - Add UI and automations
 + Automation that sends telegram message is disk status not normal
