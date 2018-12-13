@@ -11,6 +11,13 @@
 + Dark Sky Weather Summaries on climate tab
 + Display Unoccupied Mode on Settings Page
 
+# Work Tab
++ Move heater input
++ Add drive time
++ Use Sonoff to detect heater state and flip binary sensor automatically
++ Exterior facing IP cam(s)
+    - Also on Camera Tab
+
 # Hardware
 + Upgrade to RPi 3B+
 + Use my hacked sonoff for something
