@@ -1,8 +1,7 @@
 # Home Assistant
-+ Upgrade to 0.84
-    - Make sure button entity bug for chrome on touch screens is fixed
-    - Standardize lovelace per the changelog
-+ Add USGS sensor
++ Fix button themes
++ Adjust away automations
++ Split template automations from others so the automation editor is more feasible
 + Set up IR sequence that turns the bedroom ac unit to fan only
     - Add UI and automations
 + Automation that sends telegram message is disk status not normal
@@ -13,12 +12,16 @@
 + Floorplan
 + tract rss feed display with media center
 + Dark Sky Weather Summaries on climate tab
-+ Display Unoccupied Mode on Settings Page
++ ~~Display Unoccupied Mode on Settings Page~~
++ ~~Upgrade to 0.84~~
+    - ~~Make sure button entity bug for chrome on touch screens is fixed~~
+    - ~~Standardize lovelace per the changelog~~
++ ~~Add USGS sensor~~
 
 # Work Tab
 + Move heater input
 + Add drive time
-+ Use Sonoff to detect heater state and flip binary sensor automatically
++ Use Sonoff to detect heater state and flip binary sensor automatically via webhook
 + Exterior facing IP cam(s)
     - Also on Camera Tab
 
