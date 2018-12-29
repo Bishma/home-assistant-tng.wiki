@@ -1,5 +1,4 @@
 # Home Assistant
-+ Fix button themes
 + Adjust away automations
 + Early Night Mode
     - input switch - add condition to all "home mode" automations that prevents them from firing if on - turns itself off at midnight
@@ -14,6 +13,7 @@
 + Floorplan
 + tract rss feed display with media center
 + Dark Sky Weather Summaries on climate tab
++ ~~Fix button themes~~
 + ~~Display Unoccupied Mode on Settings Page~~
 + ~~Upgrade to 0.84~~
     - ~~Make sure button entity bug for chrome on touch screens is fixed~~
