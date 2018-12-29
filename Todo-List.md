@@ -2,7 +2,7 @@
 + Fix button themes
 + Adjust away automations
 + Early Night Mode
-+ input switch - add condition to all "home mode" automations that prevents them from firing if on - turns itself off at midnight
+    - input switch - add condition to all "home mode" automations that prevents them from firing if on - turns itself off at midnight
 + Split template automations from others so the automation editor is more feasible
 + Set up IR sequence that turns the bedroom ac unit to fan only
     - Add UI and automations
