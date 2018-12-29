@@ -1,4 +1,6 @@
 # Home Assistant
+
+## New Stuff
 + Adjust away automations
 + Early Night Mode
     - input switch - add condition to all "home mode" automations that prevents them from firing if on - turns itself off at midnight
@@ -19,6 +21,10 @@
     - ~~Make sure button entity bug for chrome on touch screens is fixed~~
     - ~~Standardize lovelace per the changelog~~
 + ~~Add USGS sensor~~
+
+## Bugs
++ watch_activity template sensor doesn't always update
++ Janet's attempt to "switch to" from an off state results in a timeout due to how long it takes the TV to respond to IR (14 seconds).
 
 # Work Tab
 + Move heater input
