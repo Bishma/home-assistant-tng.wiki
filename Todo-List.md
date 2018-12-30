@@ -28,7 +28,7 @@
 
 # Work Tab
 + Move heater input
-+ Add drive time
++ Add drive time - both directions
 + Use Sonoff to detect heater state and flip binary sensor automatically via webhook
 + Exterior facing IP cam(s)
     - Also on Camera Tab
