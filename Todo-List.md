@@ -1,13 +1,12 @@
 # Home Assistant
 
 ## New Stuff
-+ Adjust away automations
++ Add additional bedroom AC functions to interior climate
 + Early Night Mode
     - input switch - add condition to all "home mode" automations that prevents them from firing if on - turns itself off at midnight
 + Split template automations from others so the automation editor is more feasible
-+ Set up IR sequence that turns the bedroom ac unit to fan only
-    - Add UI and automations
 + Automation that sends telegram message is disk status not normal
++ interactive bedroom ac intent for janet
 + Condition card on climate tab that shows a highlighted alter when there are NWS alerts
 + Improve NWS alert cooldown so I don't miss worsening conditions.
 + Hide the media controls when Switch is active or when the system is off.
@@ -15,6 +14,7 @@
 + Floorplan
 + tract rss feed display with media center
 + Dark Sky Weather Summaries on climate tab
++ ~~Adjust away automations~~
 + ~~Fix button themes~~
 + ~~Display Unoccupied Mode on Settings Page~~
 + ~~Upgrade to 0.84~~
