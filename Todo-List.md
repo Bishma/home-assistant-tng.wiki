@@ -1,8 +1,11 @@
 # Home Assistant
 
 ## New Stuff
-+ Early Night Mode
-    - input switch - add condition to all "home mode" automations that prevents them from firing if on - turns itself off at midnight
++ Convert media center button entity cards to use call-service instead of toggle
+    - Add hold action for volume buttons to change volume by 5
++ In bed Mode
+    - input switch - add condition to all bedroom "home mode" automations (which turn things on) that prevents them from firing if on
+    - A second automation will turn in bed mode off at midnight(?)
 + Automation that sends telegram message is disk status not normal
 + interactive bedroom ac intent for janet
 + Condition card on climate tab that shows a highlighted alter when there are NWS alerts
