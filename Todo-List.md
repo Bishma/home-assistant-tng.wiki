@@ -1,6 +1,7 @@
 # Home Assistant
 
 ## New Stuff
++ Add alexa fallback intent to pompt for new command
 + Convert media center button entity cards to use call-service instead of toggle
     - Add hold action for volume buttons to change volume by 5
 + In bed Mode
