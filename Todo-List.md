@@ -1,7 +1,7 @@
 # Home Assistant
 
 ## New Stuff
-+ Add alexa fallback intent to pompt for new command
++ Add alexa fallback intent to prompt for new command
 + Convert media center button entity cards to use call-service instead of toggle
     - Add hold action for volume buttons to change volume by 5
 + In bed Mode
@@ -16,6 +16,7 @@
 + Floorplan
 + tract rss feed display with media center
 + Dark Sky Weather Summaries on climate tab
++ ~~Convert netatmo anemometer readings to imerial~~
 + ~~Add additional bedroom AC functions to interior climate~~
 + ~~Split template automations into functional groups to make editing easier~~
 + ~~Adjust away automations~~
