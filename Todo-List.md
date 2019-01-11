@@ -12,7 +12,7 @@
 + Condition card on climate tab that shows a highlighted alter when there are NWS alerts
 + Improve NWS alert cooldown so I don't miss worsening conditions.
 + Hide the media controls when Switch is active or when the system is off.
-+ TorqueODB2
++ TorqueOBD2
 + Floorplan
 + tract rss feed display with media center
 + Dark Sky Weather Summaries on climate tab
