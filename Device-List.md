@@ -1,5 +1,6 @@
 # Light Bulbs
 
+
 | Make / Model | Name | Room | Notes|
 | --- | --- | --- | --- | --- |
 | TP-Link LB230 | The Sink Hole | Kitchen | Multi-color |
@@ -7,6 +8,7 @@
 | TP-Link LB120 | Helen | Living Room | |
 
 # Switches
+
 
 | Make / Model | Name | Room | Notes|
 | --- | --- | --- | --- | --- |
@@ -18,12 +20,14 @@
 
 # Remote Controls / IP Blasters
 
+
 | Make / Model | Name | Room | Notes|
 | --- | --- | --- | --- | --- |
 | Logitech Harmony Home Hub | Living Room | Living Room | |
 | Broadlink RF Mini 3 | | Bedroom | |
 
 # Cameras
+
 
 | Make / Model | Name | Room | Notes|
 | --- | --- | --- | --- | --- |
@@ -32,6 +36,7 @@
 | Ring Video Doorbell 2 | | Outdoors | |
 
 # Other
+
 
 | Make / Model | Name | Room | Notes|
 | --- | --- | --- | --- | --- |
