@@ -6,7 +6,7 @@ The goal of this wiki is to provide documentation for my home automation that so
 
 + [Home Assistant](https://www.home-assistant.io/)
   + The backbone of the system
-+ Automation Devices
++ [Automation Devices](Device-List.md)
 + Synology NAS
   + Hosts home assistant database
   + Hosts backups
