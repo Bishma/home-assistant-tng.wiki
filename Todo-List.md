@@ -18,7 +18,7 @@
 + Floorplan
 + tract rss feed display with media center
 + Dark Sky Weather Summaries on climate tab
-+ ~~ Durable backups ~~
++ ~~Durable backups~~
 + ~~Convert netatmo anemometer readings to imerial~~
 + ~~Add additional bedroom AC functions to interior climate~~
 + ~~Split template automations into functional groups to make editing easier~~
