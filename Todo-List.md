@@ -1,8 +1,10 @@
 # Home Assistant
 
 ## New Stuff
++ Set up play/pause/etc on media page for listen to music activity
 + Use webhooks to report
   + Backups
+  + Phone power state
 + Add alexa fallback intent to prompt for new command
 + Convert media center button entity cards to use call-service instead of toggle
     - Add hold action for volume buttons to change volume by 5
