@@ -1,6 +1,7 @@
 # Home Assistant
 
 ## New Stuff
++ Speech enhancement intent
 + Set up play/pause/etc on media page for listen to music activity
 + Use webhooks to report
   + Backups
