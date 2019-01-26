@@ -1,10 +1,11 @@
 # Home Assistant
 
 ## New Stuff
-+ Create sensor templates for activity id and device id
-+ Rework media buttons to not use scripts
-+ Move Speech Enhancement button from the listen conditional card, to the audio button row
+
 + Speech enhancement intent for sound bar
++ Last living room activity
+  + track activity state, but not if off
++ Power script restores last activity when switching to on
 + Set up play/pause/etc on media page for listen to music activity
 + Use webhooks to report
   + Backups
@@ -24,6 +25,9 @@
 + Floorplan
 + tract rss feed display with media center
 + Dark Sky Weather Summaries on climate tab
++ ~~Move Speech Enhancement button from the listen conditional card, to the audio button row~~
++ ~~Create sensor templates for activity id and device id~~
++ ~~Rework media buttons to not use scripts~~
 + ~~Durable backups~~
 + ~~Convert netatmo anemometer readings to imerial~~
 + ~~Add additional bedroom AC functions to interior climate~~
