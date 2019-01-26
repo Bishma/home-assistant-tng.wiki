@@ -31,6 +31,13 @@
 | Amcrest IP2M-841B | PITZ2 | *Varies* | |
 | Ring Video Doorbell 2 | | Outdoors | |
 
+# Presence Detection
+
+| Make and Model | Name | Room | Notes|
+| --- | --- | --- | --- |
+| Tile Pro | D____ Keys | | |
+| Tile Pro | B____ Keys | | |
+
 # Other
 
 | Make and Model | Name | Room | Notes|
