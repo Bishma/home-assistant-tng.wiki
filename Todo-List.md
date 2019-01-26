@@ -1,7 +1,10 @@
 # Home Assistant
 
 ## New Stuff
-+ Speech enhancement intent
++ Create sensor templates for activity id and device id
++ Rework media buttons to not use scripts
++ Move Speech Enhancement button from the listen conditional card, to the audio button row
++ Speech enhancement intent for sound bar
 + Set up play/pause/etc on media page for listen to music activity
 + Use webhooks to report
   + Backups
