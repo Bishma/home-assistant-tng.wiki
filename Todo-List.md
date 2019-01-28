@@ -2,7 +2,7 @@
 
 ## New Stuff
 
-+ Speech enhancement intent for sound bar
++ Make sure all automations have entries on settings page
 + Last living room activity
   + track activity state, but not if off
 + Power script restores last activity when switching to on
@@ -11,8 +11,8 @@
   + Backups
   + Phone power state
 + Add alexa fallback intent to prompt for new command
-+ Convert media center button entity cards to use call-service instead of toggle
-    - Add hold action for volume buttons to change volume by 5
+  + Going to require appdemon
++ Add hold action for volume buttons to change volume by 3
 + In bed Mode
     - input switch - add condition to all bedroom "home mode" automations (which turn things on) that prevents them from firing if on
     - A second automation will turn in bed mode off at midnight(?)
@@ -25,6 +25,8 @@
 + Floorplan
 + tract rss feed display with media center
 + Dark Sky Weather Summaries on climate tab
++ ~~Convert media center button entity cards to use call-service instead of toggle~~
++ ~~Speech enhancement intent for sound bar~~
 + ~~Move Speech Enhancement button from the listen conditional card, to the audio button row~~
 + ~~Create sensor templates for activity id and device id~~
 + ~~Rework media buttons to not use scripts~~
@@ -41,8 +43,8 @@
 + ~~Add USGS sensor~~
 
 ## Bugs
-+ watch_activity template sensor doesn't always update
-+ Janet's attempt to "switch to" from an off state results in a timeout due to how long it takes the TV to respond to IR (14 seconds).
++ ~~watch_activity template sensor doesn't always update~~
++ ~~Janet's attempt to "switch to" from an off state results in a timeout due to how long it takes the TV to respond to IR (14 seconds).~~
 
 # Work Tab
 + Move heater input
