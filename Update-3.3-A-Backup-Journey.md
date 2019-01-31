@@ -1,6 +1,8 @@
-# Backups In Home Assistant using Hass&#46;io, the Remote Backup Add-On, A Synology Diskstation NAS, and Dropbox
+# Adding Home-Assistant to My Synology/Dropbox Backup Routine
 
-Once upon a time I could comfortably get away with using GitHub as my main backup solution. I would backup my secrets.yaml to my home backup routine and considered the database expendable. As long as I pushed all my changes I could be back up and running quickly. As Add-Ons have started becoming commonplace and various components have started moving from yaml to integrations we can't count on this any longer. This solution utilizes the [mr-bjerre/hassio-remote-backup](https://github.com/mr-bjerre/hassio-remote-backup) addon, my home [Synology Diskstation NAS](https://www.synology.com) and [Hyper Backup](https://www.synology.com/en-us/dsm/feature/hyper_backup) which sends encrypted archives to [Dropbox](https://www.dropbox.com).
+Once upon a time I could comfortably get away with using GitHub as my main backup solution for [Home Assistant](https://www.home-assistant.io). I would backup my secrets.yaml to my home backup routine on the rare times that it changed and I considered the database to be expendable so I was fairly well covered. As Add-Ons have started becoming commonplace and various components have started moving from yaml to integrations we can't count on this any longer.
+
+This solution utilizes the [mr-bjerre/hassio-remote-backup](https://github.com/mr-bjerre/hassio-remote-backup) addon, my home [Synology Diskstation NAS](https://www.synology.com) and [Hyper Backup](https://www.synology.com/en-us/dsm/feature/hyper_backup) which sends encrypted archives to [Dropbox](https://www.dropbox.com).
 
 ## Requirements
 
@@ -20,6 +22,10 @@ I generally consider a 3-2-1 strategy as a bare minimum for backups and in this 
   + Dropbox
 + 1 copy offsite
   + *See also:* Dropbox
+
+### Basic Security
+
+@TODO
 
 ### I want the HASS part to be self contained
 
