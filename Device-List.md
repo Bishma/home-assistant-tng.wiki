@@ -1,10 +1,15 @@
 # Light Bulbs
 
-| Make and Model | Name | Room | Notes|
+| Make and Model | Name | Room | IP:Host | Notes|
 | --- | --- | --- | --- |
-| TP-Link LB230 | The Sink Hole | Kitchen | Multi-color |
-| TP-Link LB120 | Teddy | Living Room | |
-| TP-Link LB120 | Helen | Living Room | |
+| TP-Link LB230 | The Sink Hole | Kitchen | | Multi-color |
+| TP-Link LB120 | Teddy | Living Room | | |
+| TP-Link LB120 | Helen | Living Room | | |
+| TP-Link LB120 | DR1 | Dining Room | .92 | |
+| TP-Link LB120 | DR2 | Dining Room | .99 | |
+| TP-Link LB120 | DR3 | Dining Room | .100 | |
+| TP-Link LB120 | DR4 | Dining Room | .101 | |
+
 
 # Switches
 
