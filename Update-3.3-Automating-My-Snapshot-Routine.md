@@ -1,4 +1,4 @@
-# Adding Home-Assistant to My Synology/Dropbox Backup Routine
+# Adding Home Assistant to My Synology/Dropbox Backup Routine
 
 There was a time when I felt comfortable using GitHub as my main backup solution for [Home Assistant](https://www.home-assistant.io). I would backup my secrets.yaml via my workstation backup routine on the rare times that it changed and I considered the database to be expendable so I was fairly well covered. As Add-Ons have started becoming commonplace and various components have started moving from yaml to integrations I no longer consider this sufficient.
 
